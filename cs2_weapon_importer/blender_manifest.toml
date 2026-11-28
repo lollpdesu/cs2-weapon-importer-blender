@@ -1,0 +1,21 @@
+schema_version = "1.0.0"
+
+id = "cs2_weapon_importer"
+version = "1.0.0"
+name = "CS2 Weapon Importer"
+tagline = "CS2 weapon and knife models with StatTrak, name tag and armature"
+maintainer = "Lollp"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:MIT"]
+copyright = [
+  "2026 Lollp",
+  "2020 REDxEYE (SourceIO subset, MIT)",
+]
+website = "https://github.com/lollpdesu/cs2-weapon-importer-blender"
+tags = ["Import-Export", "Object"]
+
+[permissions]
+files = "Read the CS2 game files and cache decoded textures and icons"
