@@ -1,5 +1,9 @@
 # CS2 Weapon Importer for Blender
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/lollpdesu)
+
+The add-on is free. If you want to support it, you can buy me a coffee on Ko-fi.
+
 A Blender add-on that imports Counter-Strike 2 weapon models straight from your CS2 install. Each weapon comes with its default materials, and you can add the StatTrak module with your kill count, a name tag with your text and the weapon's armature. It covers 34 guns, each as the CS2 or the legacy model, and 22 knives.
 
 ## Install
@@ -72,10 +76,6 @@ Imported weapons work with the [CS2 Weapon Sticker Shader](https://github.com/lo
 * Reading the game files uses part of **[SourceIO](https://github.com/REDxEYE/SourceIO)** by REDxEYE (MIT License, see `cs2_weapon_importer/sourceio/LICENSE`): its native helper library (VPK reader, BCn texture decoding, LZ4/Zstd, meshoptimizer decoding) and its binary KeyValues3 reader.
 * File layouts follow **[ValveResourceFormat / Source 2 Viewer](https://github.com/ValveResourceFormat/ValveResourceFormat)** (MIT License).
 * Not affiliated with or endorsed by Valve. Counter-Strike and CS2 are trademarks of Valve Corporation. The add-on reads your own game install and contains no game files.
-
-## Support
-
-The add-on is free. If you want to support it, you can buy me a coffee on [Ko-fi](https://ko-fi.com/lollpdesu).
 
 ## License
 
